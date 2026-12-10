@@ -1,0 +1,44 @@
+*,
+::after,
+::before {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --global-max-width: 1000px;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.errorCont {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.errorCont button {
+  cursor: pointer;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.errorCont button:hover {
+  background-color: rgb(114, 58, 58);
+}
+
+.loaderCont {
+  text-align: center;
+}
+
+.notFoundCont {
+  margin: 0 auto;
+}
